@@ -13,7 +13,7 @@ npm run preview  # serve the build locally
 
 ## Configuration
 
-- **Pro checkout link:** set `proCheckoutUrl` in `src/lib/content.ts` to the Lemon Squeezy DoorPass Pro checkout URL. While it is `null`, the Pro buttons scroll to `#pricing` and the pricing cards show "Coming soon".
+- **Pro checkout links:** `proMonthlyCheckoutUrl` and `proYearlyCheckoutUrl` in `src/lib/content.ts` point to the Lemon Squeezy checkout for the DoorPass Pro Monthly and Yearly variants.
 - **Prices:** the `plans` array in the same file.
 - **Update check:** `static/version.json` is served at `https://doorpass.zfir.dev/version.json` and read by DoorPass Pro's update checker. Bump the version for each Odoo branch when you publish a Pro release, and set each `download_url` to the real download page.
 
