@@ -4,7 +4,6 @@ export const siteUrl = 'https://doorpass.zfir.dev';
 export const supportEmail = 'izafirsk@gmail.com';
 
 export const repoUrl = 'https://github.com/zfir-dev/doorpass';
-export const proRepoUrl = 'https://github.com/zfir-dev/doorpass-pro';
 
 export const liteUrl19 = 'https://apps.odoo.com/apps/modules/19.0/doorpass';
 export const liteUrl18 = 'https://apps.odoo.com/apps/modules/18.0/doorpass';

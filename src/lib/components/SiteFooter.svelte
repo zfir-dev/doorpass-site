@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Footer, FooterLink, FooterLinkGroup } from 'flowbite-svelte';
-	import { liteUrl18, liteUrl19, proRepoUrl, repoUrl, supportEmail } from '#lib/content.js';
+	import { liteUrl18, liteUrl19, repoUrl, supportEmail } from '#lib/content.js';
 	import logo from '#lib/assets/favicon.svg';
 </script>
 
@@ -14,7 +14,6 @@
 			<FooterLink href={liteUrl19}>Apps Store 19.0</FooterLink>
 			<FooterLink href={liteUrl18}>Apps Store 18.0</FooterLink>
 			<FooterLink href={repoUrl}>GitHub</FooterLink>
-			<FooterLink href={proRepoUrl}>Pro on GitHub</FooterLink>
 			<FooterLink href="mailto:{supportEmail}">{supportEmail}</FooterLink>
 		</FooterLinkGroup>
 	</div>
