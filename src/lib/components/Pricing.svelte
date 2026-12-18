@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Badge, Button, Card } from 'flowbite-svelte';
-	import { liteUrl18, liteUrl19, plans, proCheckoutUrl, proIncludes, supportEmail } from '#lib/content.js';
+	import { liteUrl18, liteUrl19, plans, proIncludes } from '#lib/content.js';
 </script>
 
 <section id="pricing" class="scroll-mt-20 bg-gray-50 dark:bg-gray-800/50">
@@ -34,11 +34,7 @@
 					<ul class="mb-6 flex-1 list-inside list-disc space-y-2 text-gray-600 dark:text-gray-400">
 						{#each proIncludes as item (item)}<li>{item}</li>{/each}
 					</ul>
-					{#if proCheckoutUrl}
-						<Button href={proCheckoutUrl}>Buy Pro {plan.name}</Button>
-					{:else}
-						<Button href="mailto:{supportEmail}?subject=DoorPass%20Pro%20launch" color="alternative">Coming soon: email me</Button>
-					{/if}
+					<Button href={plan.checkoutUrl}>Buy Pro {plan.name}</Button>
 				</Card>
 			{/each}
 		</div>

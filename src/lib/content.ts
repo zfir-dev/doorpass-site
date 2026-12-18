@@ -8,18 +8,18 @@ export const repoUrl = 'https://github.com/zfir-dev/doorpass';
 export const liteUrl19 = 'https://apps.odoo.com/apps/modules/19.0/doorpass';
 export const liteUrl18 = 'https://apps.odoo.com/apps/modules/18.0/doorpass';
 
-/**
- * The one line to change when the Lemon Squeezy DoorPass Pro product exists:
- * set it to the checkout URL, for example 'https://<store>.lemonsqueezy.com/checkout/buy/<id>'.
- * While it is null the Pro buttons scroll to #pricing and the pricing card shows "Coming soon".
- */
-export const proCheckoutUrl: string | null = null;
+/** Lemon Squeezy checkout for the DoorPass Pro Monthly variant (2396670). */
+export const proMonthlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/e05a37fb-d348-4c4f-bae0-2f0fff9e4349';
 
-export const proHref = proCheckoutUrl ?? '#pricing';
+/** Lemon Squeezy checkout for the DoorPass Pro Yearly variant (2396671). */
+export const proYearlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/0f52c2fd-0668-49ad-b44b-0cdbfb433615';
+
+/** The hero button leads to the pricing section so visitors can choose Monthly or Yearly. */
+export const proHref = '#pricing';
 
 export const plans = [
-	{ id: 'monthly', name: 'Monthly', price: '$15', period: 'per month', note: 'Cancel any time.' },
-	{ id: 'yearly', name: 'Yearly', price: '$119', period: 'per year', note: 'Save 33%: four months free.', highlight: true }
+	{ id: 'monthly', name: 'Monthly', price: '$15', period: 'per month', note: 'Cancel any time.', checkoutUrl: proMonthlyCheckoutUrl },
+	{ id: 'yearly', name: 'Yearly', price: '$119', period: 'per year', note: 'Save 33%: four months free.', highlight: true, checkoutUrl: proYearlyCheckoutUrl }
 ] as const;
 
 export const proIncludes = [
