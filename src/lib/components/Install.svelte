@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { liteUrl18, liteUrl19, repoUrl, proRepoUrl } from '#lib/content.js';
+	import { liteUrl18, liteUrl19, repoUrl } from '#lib/content.js';
 </script>
 
 <section id="install" class="scroll-mt-20 bg-white dark:bg-gray-900">
@@ -23,7 +23,6 @@
 					<li>In Settings → Events → DoorPass Pro, paste your licence key and activate it.</li>
 					<li>For wallet passes, add your own Apple Pass Type ID certificate or Google Wallet service account in the same Settings area.</li>
 				</ol>
-				<p class="mt-3 text-sm text-gray-500 dark:text-gray-400">Pro module source and notes: <a class="underline" href={proRepoUrl}>doorpass-pro</a>.</p>
 			</div>
 		</div>
 		<div class="mt-10 rounded-lg border border-amber-300 bg-amber-50 p-4 text-amber-900 dark:border-amber-700 dark:bg-amber-950 dark:text-amber-100">
