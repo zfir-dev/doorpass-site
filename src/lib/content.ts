@@ -8,11 +8,11 @@ export const repoUrl = 'https://github.com/zfir-dev/doorpass';
 export const liteUrl19 = 'https://apps.odoo.com/apps/modules/19.0/doorpass';
 export const liteUrl18 = 'https://apps.odoo.com/apps/modules/18.0/doorpass';
 
-/** Lemon Squeezy checkout for the DoorPass Pro Monthly variant (2396670). */
-export const proMonthlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/e05a37fb-d348-4c4f-bae0-2f0fff9e4349';
+/** Lemon Squeezy checkout for the DoorPass Pro Monthly variant (2396746). */
+export const proMonthlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/3a7f7c2a-3898-4a2a-84f5-b8f0d7a5b2d8';
 
-/** Lemon Squeezy checkout for the DoorPass Pro Yearly variant (2396671). */
-export const proYearlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/0f52c2fd-0668-49ad-b44b-0cdbfb433615';
+/** Lemon Squeezy checkout for the DoorPass Pro Yearly variant (2396747). */
+export const proYearlyCheckoutUrl = 'https://zfir.lemonsqueezy.com/checkout/buy/c452a1b4-3b0d-4d25-a608-353bc80a3bb2';
 
 /** The hero button leads to the pricing section so visitors can choose Monthly or Yearly. */
 export const proHref = '#pricing';
